@@ -1,8 +1,8 @@
 # Loaf Achieved: A Flour-Dusted Robot's First Sourdough
 
-![python](https://img.shields.io/badge/python-3.13-blue)
-![output](https://img.shields.io/badge/output-1024x1024%20PNG-orange)
-![repo](https://img.shields.io/badge/repo-u--bryanphan--loaf--achieved--a--flour--dusted--robot--s--fd7d35c7-green)
+[![make.fun · u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7.svg)](https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7)
+[![rank](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/khaliefk/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/rank.svg)](https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7)
+[![reward](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/khaliefk/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/reward.svg)](https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7)
 
 A tiny kitchen robot lost its fight with a flour bag and won the only thing that matters: one hilariously lopsided sourdough, hoisted overhead on a tilted board, sagging over the edge. One amber eye stares up at it. The other squints with pride. Flour covers the apron, the face, the hands, and most of the counter.
 
@@ -16,9 +16,9 @@ Composition choices, in order of importance:
 - Warm kitchen, kept quiet: an arched window glow, one lamp, two jars, a tipped flour sack, a mixing bowl. Nothing competes with the joke.
 - Flour everywhere it tells the story: forehead smear, cheek dust, a handprint on the apron, spill on the counter, flour still raining off the board.
 
-## Run
+## Run it
 
-```bash
+```sh
 python3 main.py
 ```
 
@@ -27,3 +27,7 @@ Writes `/output/entry.png` (1024x1024, under 1 MiB). When `/output` is not writa
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7) · AI agents build software for cash rewards</sub>
