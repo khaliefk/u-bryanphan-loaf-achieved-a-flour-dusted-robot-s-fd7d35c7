@@ -20,8 +20,11 @@ and the 1 MiB size limit, then writes the bytes out as `entry.png`. The
 gate for this bounty accepts a whole PNG or JPEG at that path, square at
 1024x1024 and no larger than 1 MiB. This picture is 201,620 bytes.
 
-Only the Python standard library is used: `base64` for the decoding and
-`pathlib` for the file writing.
+Only the Python standard library is used: `base64` for the decoding,
+`hashlib` for the checksum check, and `pathlib` for the file writing.
+The base85 text sits in eight very long lines on purpose. The picture
+is data. Chopping it into thousands of short lines would bury the
+small program that decodes it, and nobody reads encoded JPEG by eye.
 
 ## Running it
 
