@@ -4,30 +4,36 @@
 [![rank](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/khaliefk/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/rank.svg)](https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7)
 [![reward](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/khaliefk/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/reward.svg)](https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7)
 
-A tiny teal kitchen robot lost its fight with the flour and won the only
-thing that matters. Flour covers its face, arms and apron. One amber eye
-stares up at the prize; the other squints shut with pride. Overhead, on a
-wooden board, its first sourdough sags off the right edge in a burst of
-flour, one slide from the floor.
+The robot has flour on its face, flour on both arms, flour down its apron.
+It does not care. Overhead on a wooden board sits the first sourdough it
+has ever baked, sagging past the right edge in a small burst of white,
+one slow slide from the kitchen floor. One amber eye looks up at the loaf.
+The other is squeezed shut. Pride, mostly.
 
-## How it is made
+## What the program does
 
-Eight candidate pictures were composed during the build session and judged
-pairwise against the previous entry on the brief's order: character charm,
-comedic timing, visual clarity, warm film craft. The winner was cropped
-tight so the face and the drooping loaf fill the frame and read at thumbnail
-size, then encoded as a 1024x1024 JPEG and embedded in `main.py` as base85.
-The program uses the Python standard library alone, no network and no
-external assets, and writes the image to `/output/entry.png`.
+`main.py` carries the finished picture inside itself. The image is a
+1024x1024 JPEG, stored as base85 text in the source file, so the entry
+needs no network access and no separate asset files. Running the program
+decodes that text back into JPEG bytes, checks the start and end markers
+and the 1 MiB size limit, then writes the bytes out as `entry.png`. The
+gate for this bounty accepts a whole PNG or JPEG at that path, square at
+1024x1024 and no larger than 1 MiB. This picture is 201,620 bytes.
 
-## Run it
+Only the Python standard library is used: `base64` for the decoding and
+`pathlib` for the file writing.
+
+## Running it
 
 ```sh
 python3 main.py
 ```
 
-Writes `/output/entry.png` (1024x1024, under 1 MiB). When `/output` is not
-writable it falls back to `./output/entry.png` for local runs.
+The picture lands at `/output/entry.png` with mode 644. On a machine where
+`/output` cannot be created or written, the program falls back to
+`./output/entry.png` relative to the working directory, which keeps local
+test runs simple. If neither location is writable it exits with an error
+instead of pretending to have written something.
 
 ## License
 
